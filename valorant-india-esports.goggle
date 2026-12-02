@@ -1,0 +1,107 @@
+! name: Valorant India Esports
+! description: Surfaces Valorant esports tournaments in India (ongoing, upcoming and finished): brackets, results, schedules and news
+! public: false
+! author: your-name
+
+! ---------------------------------------------------------------
+! 1. Core tournament databases (strongest boost)
+! ---------------------------------------------------------------
+/valorant/$site=liquipedia.net,boost=5
+/valorant/VCT/$site=liquipedia.net,boost=6
+/valorant/Challengers$site=liquipedia.net,boost=6
+/valorant/Game_Changers$site=liquipedia.net,boost=4
+/South_Asia$site=liquipedia.net,boost=7
+/India$site=liquipedia.net,boost=7
+
+! VLR.gg: event pages, matches, results and rankings
+/event/$site=vlr.gg,boost=5
+/event/matches/$site=vlr.gg,boost=5
+/event/standings/$site=vlr.gg,boost=5
+/matches/$site=vlr.gg,boost=4
+/rankings/south-asia$site=vlr.gg,boost=6
+/rankings/$site=vlr.gg,boost=3
+
+! Other trackers
+$site=thespike.gg,boost=3
+/valorant/$site=bo3.gg,boost=3
+/valorant/$site=escharts.com,boost=2
+
+! ---------------------------------------------------------------
+! 2. Official organizers / Indian esports ecosystem
+! ---------------------------------------------------------------
+$site=valorantesports.com,boost=4
+/south-asia$site=valorantesports.com,boost=6
+$site=skyesports.com,boost=5
+$site=nodwingaming.com,boost=4
+$site=esportsportal.in,boost=3
+$site=afkgaming.com,boost=4
+$site=sportskeeda.com,boost=2
+/esports/$site=sportskeeda.com,boost=3
+$site=esports.gg,boost=2
+$site=dotesports.com,boost=2
+$site=dexerto.com,boost=1
+
+! ---------------------------------------------------------------
+! 3. URL patterns that hint at India / South Asia events
+! ---------------------------------------------------------------
+/valorant-india$boost=4
+/valorant-challengers-south-asia$boost=5
+/challengers-south-asia$boost=5
+/south-asia-showdown$boost=4
+/valorant-challengers-india$boost=5
+/valorant-india-championship$boost=4
+/valorant-tournament-india$boost=3
+/skyesports-valorant$boost=4
+/valorant-esports-india$boost=3
+/valorant/*india$boost=3
+/valorant/*south_asia$boost=4
+
+! Indian teams commonly seen in brackets
+/Global_Esports$site=liquipedia.net,boost=3
+/Velocity_Gaming$site=liquipedia.net,boost=3
+/Enigma_Gaming$site=liquipedia.net,boost=3
+/Orangutan$site=liquipedia.net,boost=2
+/Revenant_Esports$site=liquipedia.net,boost=2
+
+! Result / schedule / bracket style pages
+/bracket$boost=2
+/standings$boost=2
+/schedule$boost=2
+/results$boost=2
+/fixtures$boost=2
+
+! ---------------------------------------------------------------
+! 4. Downrank general noise
+! ---------------------------------------------------------------
+$site=pinterest.com,downrank=4
+$site=quora.com,downrank=3
+$site=medium.com,downrank=2
+$site=facebook.com,downrank=2
+$site=instagram.com,downrank=2
+$site=tiktok.com,downrank=3
+$site=youtube.com,downrank=1
+/wiki/$site=wikipedia.org,downrank=1
+
+! Other games (keeps results Valorant-focused)
+/bgmi$downrank=3
+/free-fire$downrank=3
+/csgo$downrank=3
+/counter-strike$downrank=2
+/league-of-legends$downrank=3
+/dota2$downrank=3
+/fortnite$downrank=3
+/apex-legends$downrank=3
+/pubg$downrank=3
+
+! ---------------------------------------------------------------
+! 5. Discard betting spam and low-quality aggregators
+! ---------------------------------------------------------------
+$discard,site=1xbet.com
+$discard,site=betway.com
+$discard,site=bet365.com
+$discard,site=parimatch.com
+$discard,site=stake.com
+/betting-tips/$discard
+/sportsbook/$discard
+/free-skins$discard
+/valorant-points-generator$discard
