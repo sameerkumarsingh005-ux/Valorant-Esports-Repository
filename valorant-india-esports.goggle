@@ -1,7 +1,7 @@
 ! name: Valorant India Esports
 ! description: Surfaces Valorant esports tournaments in India (ongoing, upcoming and finished): brackets, results, schedules and news
-! public: false
-! author: your-name
+! public: true
+! author: Sameer Kumar
 
 ! ---------------------------------------------------------------
 ! 1. Core tournament databases (strongest boost)
