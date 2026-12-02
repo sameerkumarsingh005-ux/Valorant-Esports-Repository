@@ -1,0 +1,77 @@
+! name: Web Games
+! description: Boosts free browser games sites and downranks app stores and spam
+! public: false
+! author: sameer
+
+! Major free browser game portals
+$site=poki.com,boost=6
+$site=crazygames.com,boost=6
+$site=y8.com,boost=5
+$site=miniclip.com,boost=5
+$site=kongregate.com,boost=5
+$site=newgrounds.com,boost=5
+$site=armorgames.com,boost=5
+$site=coolmathgames.com,boost=5
+$site=silvergames.io,boost=5
+$site=gamepix.com,boost=4
+$site=kiz10.com,boost=4
+$site=games.cdn.famobi.com,boost=3
+$site=addictinggames.com,boost=4
+$site=agame.com,boost=3
+$site=gamemonetize.com,boost=3
+$site=lagged.com,boost=3
+$site=plays.org,boost=3
+$site=geometrygame.org,boost=2
+
+! itch.io browser games only
+/games/html5$site=itch.io,boost=6
+/games/free$site=itch.io,boost=3
+
+! Popular io style and multiplayer browser games
+$site=krunker.io,boost=4
+$site=slither.io,boost=3
+$site=agar.io,boost=3
+$site=skribbl.io,boost=3
+$site=diep.io,boost=3
+$site=shellshock.io,boost=3
+$site=venge.io,boost=3
+$site=geoguessr.com,boost=3
+
+! URL hints
+/games/$boost=2
+/game/$boost=2
+/play/$boost=3
+/online-games$boost=3
+/free-online-games$boost=3
+/browser-games$boost=4
+/html5-games$boost=4
+/io-games$boost=4
+/play-online$boost=3
+
+! Downrank app stores and video noise
+$site=apps.apple.com,downrank=4
+$site=play.google.com,downrank=4
+$site=apkpure.com,downrank=5
+$site=pinterest.com,downrank=4
+$site=quora.com,downrank=3
+$site=facebook.com,downrank=2
+$site=tiktok.com,downrank=3
+$site=youtube.com,downrank=2
+$site=reddit.com,downrank=1
+
+! Downrank download only and console results
+/download$downrank=2
+/steam$downrank=2
+/ps5$downrank=3
+/xbox$downrank=3
+/nintendo-switch$downrank=3
+
+! Discard pirate and spam sites
+$discard,site=ocean-of-games.com
+$discard,site=igg-games.com
+$discard,site=steamunlocked.net
+$discard,site=skidrowreloaded.com
+$discard,site=fitgirl-repacks.site
+$discard,site=1xbet.com
+$discard,site=bet365.com
+$discard,site=stake.com
